@@ -4,12 +4,12 @@
 
 <br /><br />
 
-<img src="docs/logo-cemol-badge.png" alt="CEMOL — Centro de Bioestabilidade Molecular do Cerrado" width="76" />
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="76" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="76" />
 
 # SpecBoard
 
 **Controle visual, validação humana e servidor MCP para projetos conduzidos por agentes de IA.**  
-Desenvolvido pelo **CEMOL — Centro de Bioestabilidade Molecular do Cerrado (UEG)**.  
+Desenvolvido pelo **MPhysChem Lab · CEMOL — Centro de Estabilidade Biomolecular do Cerrado (UEG)**.  
 O agente executa e prepara evidências — **mas só você aprova, pausa, pede ajustes e libera a próxima fase**, direto no navegador.
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
@@ -289,11 +289,11 @@ specboard/
 
 <div align="center">
 
-<img src="docs/logo-cemol.png" alt="CEMOL — Centro de Bioestabilidade Molecular do Cerrado (UEG)" width="170" />
+<img src="docs/mphyschem_logo.png" alt="MPhysChem Lab" width="170" />&nbsp;&nbsp;&nbsp;<img src="docs/cemol_logo.png" alt="CEMOL — Centro de Estabilidade Biomolecular do Cerrado" width="170" />
 
 <br />
 
-Desenvolvido pelo **CEMOL — Centro de Bioestabilidade Molecular do Cerrado (UEG)**  
+Desenvolvido pelo **MPhysChem Lab · CEMOL — Centro de Estabilidade Biomolecular do Cerrado (UEG)**  
 Distribuído sob a licença **[Apache License 2.0](LICENSE)**.
 
 </div>
